@@ -10,6 +10,23 @@ window.FULL_SASS_CONTENT = {
   results: [
     {
       published: true,
+      week: "December 1, 2026",
+      title: "Caulk Gobblers Repeat!<br>Turkey Breasts Win Again!",
+      intro:
+        "We had to go all the way to the tiebreaker to crown Turkey Breasts as champs at Hold Out Brewing, while the Caulk Gobblers made it a back to back victory by winning by two points at the Bar & Grill. Thanks for coming back and having a blast with us each Tuesday!",
+      notes: [
+        "1. Caulk Gobblers; 2. Turkey Breasts; 3. The Hold Out Bar & Grill Scoreboard; 4. Hold Out Brewing Scoreboard; 5. The Weekly Categories"
+      ],
+      media: [
+        { type: "image", src: "images/Cgobblers.jpg", alt: "Caulk Gobblers"},
+        { type: "image", src: "images/tbreasts.jpg", alt: "Turkey Breasts"},
+        { type: "image", src: "images/HOBaGscores12126.png", alt: "The Hold Out Bar & Grill Scoreboard"},
+        { type: "image", src: "images/HOBScores12126.png", alt: "Hold Out Brewing Scoreboard"},
+        { type: "image", src: "images/weeklyCategories11-30-26.jpg", alt: "Weekly Categories"}
+      ]
+    },
+    {
+      published: true,
       week: "November 17, 2026",
       title: "Beer Pressure + Caulk Gobblers On Top!",
       intro:
