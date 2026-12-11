@@ -10,6 +10,23 @@ window.FULL_SASS_CONTENT = {
   results: [
     {
       published: true,
+      week: "December 8, 2026",
+      title: "Pin Pals Back On Top (they called it!)<br>Clinical Finishers Win Tight Race",
+      intro:
+        "We had close contests at both Hold Outs as the Pin Pals and Clinical Finishers won the week! We honored Michael Caine through trivia, and played Which One's Bigger?",
+      notes: [
+        "1. Pin Pals; 2. Clinical Finishers; 3.Hold Out Brewing Scoreboard; 4. The Hold Out Bar & Grill Scoreboard; 5. The Weekly Categories"
+      ],
+      media: [
+        { type: "image", src: "images/PinFnPals.jpg", alt: "Pin Pals"},
+        { type: "image", src: "images/clinicalFinishers.jpg", alt: "Turkey Breasts"},
+        { type: "image", src: "images/HOBScores12826.png", alt: "Hold Out Brewing Scoreboard"},
+        { type: "image", src: "images/HOBaGscores12826.png", alt: "The Hold Out Bar & Grill Scoreboard"},
+        { type: "image", src: "images/weeklyCategories12-8-26.jpg", alt: "Weekly Categories"}
+      ]
+    },
+    {
+      published: true,
       week: "December 1, 2026",
       title: "Caulk Gobblers Repeat!<br>Turkey Breasts Win Again!",
       intro:
