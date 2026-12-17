@@ -10,6 +10,23 @@ window.FULL_SASS_CONTENT = {
   results: [
     {
       published: true,
+      week: "December 15, 2026",
+      title: "Notorious HEB Wins In Their Debut Effort!<br>Your Body Is 70% Water and Daddy's Thirsty wins (again) at Hold Out Brewing!",
+      intro:
+        "We tipped our toes into the holiday season with some Hanukkah TV and some Red and Green clues. A big shakeup in Round 8 flipped results at Hold Out Brewing, while first-timers Notorious HEB won big at the Bar & Grill!",
+      notes: [
+        "1. Notorious HEB; 2. Your body is 70% water and daddy's thirsty; 3.Hold Out Brewing Scoreboard; 4. The Hold Out Bar & Grill Scoreboard; 5. The Weekly Categories"
+      ],
+      media: [
+        { type: "image", src: "images/notoriousHEB.jpg", alt: "Notorious HEB"},
+        { type: "image", src: "images/longNamez.jpg", alt: "Your body is 70% water and daddy's thirsty"},
+        { type: "image", src: "images/HOBScores121526.png", alt: "Hold Out Brewing Scoreboard"},
+        { type: "image", src: "images/HOBaGscores121526.png", alt: "The Hold Out Bar & Grill Scoreboard"},
+        { type: "image", src: "images/weeklyCategories12-15-26.jpg", alt: "Weekly Categories"}
+      ]
+    },
+    {
+      published: true,
       week: "December 8, 2026",
       title: "Pin Pals Back On Top (they called it!)<br>Clinical Finishers Win Tight Race",
       intro:
