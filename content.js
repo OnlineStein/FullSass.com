@@ -10,6 +10,23 @@ window.FULL_SASS_CONTENT = {
   results: [
     {
       published: true,
+      week: "December 22, 2026",
+      title: "Sleigh All Day Slays the Night!<br>Notorious HEB Goes Back2Back!",
+      intro:
+        "We got festive AF, and the team with the tiny penguin jacket won at Hold Out Brewing! Meanwhile, up North at the Bar & Grill, Notorious HEB made it clear they are some SERIOUS trivia competitors not to be messed with. They've played twice, and won twice! Dang!",
+      notes: [
+        "1. Sleigh All Day; 2. Hold Out Brewing Scoreboard; 3. Hold Out Bar & Grill Scoreboard; 4. Celebrity Santas; 5. Celebrity Santa Answers"
+      ],
+      media: [
+        { type: "image", src: "images/SleighAllDay.jpg", alt: "Team Sleigh All Day"},
+        { type: "image", src: "images/HOBScores122226.png", alt: "Hold Out Brewing Scoreboard"},
+        { type: "image", src: "images/HOBaGscores122226.png", alt: "The Hold Out Bar & Grill Scoreboard"},
+        { type: "image", src: "images/celebritySantas2026.jpg", alt: "Visual Round"},
+        { type: "image", src: "images/celebritySantas2026answers.jpg", alt: "Visual Round Answers"}
+      ]
+    },
+    {
+      published: true,
       week: "December 15, 2026",
       title: "Notorious HEB Wins In Their Debut Effort!<br>Your Body Is 70% Water and Daddy's Thirsty wins (again) at Hold Out Brewing!",
       intro:
