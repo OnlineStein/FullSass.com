@@ -8,6 +8,23 @@ window.FULL_SASS_CONTENT = {
     }
   },
   results: [
+        {
+      published: true,
+      week: "December 29, 2026",
+      title: "Wisdom Teeth wins the night and the month at Hold Out Brewing!<br>At the Bar & Grill, Skeeter Skeeter on My Peter wins the night, while Jingle Bell Caulk took the month!",
+      intro:
+        "WWe had a bunch of tight races for the weekly and monthly champs - barnburner after barnburner! Wisdom Teeth pulled out to an early lead and extended it - with only two people playing! It was their first weekly win in quite a while, and propelled them to the top of the monthly leaderboard too! Jingle Bell Caulk came back and won the monthly prize up North. They won $50 plus a fun prize pack of goodies. But there was yet another winner, as Skeeter Skeeter on My Peter won the night by 3! They truly knew the most about all the dumb stuff that happened this year.<br><br>Happy New Year everyone! Here's to a fantastic 2026 and an even better 2027!",
+      notes: [
+        "1. Jingle Bell Caulk; 2. Wisdom Teeth; 3. Hold Out Bar & Grill Scoreboard; 4. Hold Out Brewing Scoreboard; 5. The weekly categories"
+      ],
+      media: [
+        { type: "image", src: "images/jinglebellcaulk.jpg", alt: "Team Jingle Bell Caulk"},
+        { type: "image", src: "images/wisdom.jpg", alt: "Wisdom Teeth"},
+        { type: "image", src: "images/HOBaGscores122926.png", alt: "The Hold Out Bar & Grill Scoreboard"},
+        { type: "image", src: "images/HOBScores122926.png", alt: "Hold Out Brewing Scoreboard"},        
+        { type: "image", src: "images/weeklyCategories12-29-26.jpg", alt: "Weekly Categories"}
+      ]
+    },
     {
       published: true,
       week: "December 22, 2026",
